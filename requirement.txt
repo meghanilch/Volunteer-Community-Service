@@ -1,6 +1,9 @@
 Node.js >= 18
 npm >= 9
 
-# Frontend runtime dependencies are defined in package.json
-# Install with:
+# Frontend dependencies:
+# npm install
+#
+# Backend dependencies:
+# cd backend
 # npm install
